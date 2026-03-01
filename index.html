@@ -204,6 +204,69 @@ nav a:hover { color: var(--ink); }
   font-size: 0.48rem; letter-spacing: 0.1em; color: var(--light);
 }
 
+/* ── VIDEO SECTION ── */
+#video {
+  padding: 5rem 2.5rem 4rem;
+  border-top: 1px solid var(--off);
+  max-width: 900px;
+}
+.video-label {
+  font-family: 'Space Mono', monospace; font-size: 0.55rem;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--light); margin-bottom: 2rem;
+}
+.video-intro {
+  display: flex; justify-content: space-between;
+  align-items: flex-end; gap: 2rem; margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+.video-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-style: italic; font-weight: 400; line-height: 1.1;
+  color: var(--ink);
+}
+.video-title em { font-style: normal; }
+.video-role {
+  font-family: 'Space Mono', monospace; font-size: 0.55rem;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--mid); white-space: nowrap;
+  border: 1px solid var(--off); padding: 0.4rem 0.9rem;
+}
+.video-embed-wrap {
+  position: relative; width: 100%;
+  padding-bottom: 56.25%; /* 16:9 */
+  background: var(--ink);
+  margin-bottom: 1rem;
+}
+.video-embed-wrap iframe {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; border: none;
+}
+.video-meta {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 0.5rem;
+}
+.video-channel {
+  font-family: 'Space Mono', monospace; font-size: 0.55rem;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid);
+}
+.video-channel a {
+  color: var(--ink); text-decoration: none;
+  border-bottom: 1px solid var(--light);
+  transition: border-color 0.25s;
+}
+.video-channel a:hover { border-color: var(--ink); }
+.video-placeholder {
+  border: 1px dashed var(--light);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+.video-placeholder p {
+  font-family: 'Space Mono', monospace; font-size: 0.52rem;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--light);
+}
+
 /* ── ABOUT ── */
 #about {
   padding: 5rem 2.5rem 4rem;
@@ -338,7 +401,9 @@ footer {
 <header id="header">
   <a href="#" class="site-name">Runa Morgan</a>
   <nav>
-    <a href="#work">Work</a>
+    <a href="#work">Photography</a>
+    <a href="#design">Graphic Design</a>
+    <a href="#video">Video</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
     <span class="nav-avail">Available</span>
@@ -436,10 +501,9 @@ footer {
 </div>
 
 <div class="img-row w-mid">
-  <div class="design-card sage-card">
-    <div class="dc-label">Graphic Design</div>
-    <div class="dc-title">Add your design<br>project here</div>
-    <div class="dc-note">swap inner content for a Cloudinary img tag</div>
+  <div class="iw">
+    <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1600,q_auto,f_auto/v1772331578/Copy_of_GLO-Brilliant-APlus-2_Original_wmxgh4.jpg" alt="GLO Brilliant — The Magic is in the Mouthpiece">
+    <div class="cap"><span>GLO Brilliant — Hero</span><span>product · graphic design</span></div>
   </div>
 </div>
 ```
@@ -501,14 +565,137 @@ footer {
 </div>
 
 <div class="img-row w-mid">
-  <div class="design-card dark-card">
-    <div class="dc-label">Graphic Design</div>
-    <div class="dc-title">Add your design<br>project here</div>
-    <div class="dc-note">swap inner content for a Cloudinary img tag</div>
+  <div class="iw">
+    <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331578/Copy_of_GLO-Brilliant-LI-4_Original_yxein0.jpg" alt="GLO Brilliant — How to Use">
+    <div class="cap"><span>GLO Brilliant — How to Use</span><span>product · graphic design</span></div>
   </div>
 </div>
 ```
 
+  </div>
+</div>
+
+<!-- GLO SCIENCE SECTION -->
+
+<div id="design" class="section-head">
+  <div class="sh-label">Graphic Design — GLO Science</div>
+  <div class="sh-line"></div>
+  <div class="sh-count">6 images</div>
+</div>
+
+<div class="stream">
+
+  <div class="img-row w-full">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1600,q_auto,f_auto/v1772331578/Copy_of_GLO-Brilliant-APlus-2_Original_wmxgh4.jpg" alt="GLO Brilliant — The Magic is in the Mouthpiece">
+      <div class="cap"><span>GLO Brilliant — Hero</span><span>product design</span></div>
+    </div>
+  </div>
+
+  <div class="img-pair pair-2">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331580/Copy_of_GLO-Brilliant-LI-7_Original_vfhqxi.jpg" alt="GLO Brilliant — Lip Care">
+      <div class="cap"><span>Lip Care</span><span>product design</span></div>
+    </div>
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331581/Copy_of_GLO-Brilliant-LI-3_Original_eekj5l.jpg" alt="GLO Brilliant — Whitening Gels">
+      <div class="cap"><span>Whitening Gels</span><span>product design</span></div>
+    </div>
+  </div>
+
+  <div class="img-pair pair-23">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331578/Copy_of_GLO-Brilliant-LI-4_Original_yxein0.jpg" alt="GLO Brilliant — How to Use">
+      <div class="cap"><span>How to Use</span><span>product design</span></div>
+    </div>
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331580/Copy_of_GLO-Brilliant-LI-5-b_Original_qkiwya.jpg" alt="GLO Brilliant — Technology">
+      <div class="cap"><span>G.L.O. Technology</span><span>product design</span></div>
+    </div>
+  </div>
+
+  <div class="img-row w-mid">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772331577/Copy_of_GLO-Brilliant-LI-6_Original_y40hdi.jpg" alt="GLO Brilliant — Guided Light Optics">
+      <div class="cap"><span>Guided Light Optics</span><span>product design</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- WINE LABELS -->
+
+<div class="section-head">
+  <div class="sh-label">Graphic Design — Wine Labels</div>
+  <div class="sh-line"></div>
+  <div class="sh-count">2 images</div>
+</div>
+
+<div class="stream">
+
+  <div class="img-pair pair-2">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772332220/Screenshot_2026-02-28_at_6.29.25_PM_w7spf7.png" alt="Wine Label Design 1">
+      <div class="cap"><span>Wine Label</span><span>graphic design</span></div>
+    </div>
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772332221/Screenshot_2026-02-28_at_6.29.50_PM_u6u7jm.png" alt="Wine Label Design 2">
+      <div class="cap"><span>Wine Label</span><span>graphic design</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- BUSINESS CARDS -->
+
+<div class="section-head">
+  <div class="sh-label">Graphic Design — Business Cards</div>
+  <div class="sh-line"></div>
+  <div class="sh-count">2 images</div>
+</div>
+
+<div class="stream">
+
+  <div class="img-pair pair-2">
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772332329/1_xm6zaa.png" alt="Business Card Design 1">
+      <div class="cap"><span>Business Card</span><span>graphic design</span></div>
+    </div>
+    <div class="iw">
+      <img src="https://res.cloudinary.com/dgfcpm5yg/image/upload/w_1200,q_auto,f_auto/v1772332327/2_zzg7wh.png" alt="Business Card Design 2">
+      <div class="cap"><span>Business Card</span><span>graphic design</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- VIDEO -->
+
+<div id="video">
+  <p class="video-label">Video Work</p>
+  <div class="video-intro">
+    <h2 class="video-title">
+      Cinematographer &amp; Editor<br>
+      <em>@arigatokendo</em>
+    </h2>
+    <div class="video-role">Cinematographer &amp; Editor</div>
+  </div>
+
+  <div class="video-embed-wrap">
+    <iframe
+      src="https://www.youtube.com/embed/vlmzGAIOly8"
+      title="@arigatokendo"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <div class="video-meta">
+    <span class="video-channel">Published on <a href="https://www.youtube.com/@arigatokendo" target="_blank">@arigatokendo</a></span>
+    <span class="video-channel">Camera · Edit · Color</span>
+  </div>
+
+  <div class="video-placeholder">
+    <p>More videos coming soon — paste a YouTube URL to add another</p>
   </div>
 </div>
 
@@ -518,7 +705,7 @@ footer {
   <p class="about-label">About</p>
   <p class="about-body">
     I'm <strong>Runa Morgan</strong>, a photographer and content creator based in California. My eye is shaped by the coast — salt air, shifting light, the beauty in overlooked moments.<br><br>
-    I work across architecture, portrait, product, and graphic design. I shoot with a Sony A7IV and an iPhone 17. Two of my DIY home videos found their way to over 2 million people. I believe the best work happens when you stop trying to make it look good and just pay attention.
+    I work across photography, graphic design, and video — shooting and editing for <a href="https://www.youtube.com/@arigatokendo" target="_blank" style="color:var(--ink);border-bottom:1px solid var(--light);">@arigatokendo</a> on YouTube and creating content that has reached over 2 million people. I shoot with a Sony A7IV and an iPhone 17. I believe the best work happens when you stop trying to make it look good and just pay attention.
   </p>
   <div class="about-meta">
     <div class="meta-item">Sony A7IV + iPhone 17<span>gear</span></div>
@@ -532,7 +719,7 @@ footer {
 
 <div id="contact">
   <p class="contact-label">Get in touch</p>
-  <a href="mailto:hello@runamorgan.com" class="contact-email">hello@runamorgan.com</a>
+  <a href="/cdn-cgi/l/email-protection#9af2fff6f6f5dae8eff4fbf7f5e8fdfbf4b4f9f5f7" class="contact-email"><span class="__cf_email__" data-cfemail="ddb5b8b1b1b29dafa8b3bcb0b2afbabcb3f3beb2b0">[email&#160;protected]</span></a>
   <p class="contact-note">Available for photography, design &amp; commercial projects</p>
   <form class="cform" onsubmit="return false;">
     <div class="cf-row">
@@ -557,47 +744,42 @@ footer {
   </div>
 </footer>
 
-<script>
-  // Cursor
-  const cur = document.getElementById('cur');
-  const trail = document.getElementById('curTrail');
-  let mx=0, my=0, tx=0, ty=0;
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 
-  document.addEventListener('mousemove', e => {
-    mx = e.clientX; my = e.clientY;
-    cur.style.transform = `translate(${mx - 3}px, ${my - 3}px)`;
-  });
-  (function animTrail() {
-    tx += (mx - tx) * 0.1;
-    ty += (my - ty) * 0.1;
-    trail.style.transform = `translate(${tx}px, ${ty}px)`;
-    requestAnimationFrame(animTrail);
-  })();
+// Cursor
+const cur = document.getElementById(‘cur’);
+const trail = document.getElementById(‘curTrail’);
+let mx=0, my=0, tx=0, ty=0;
 
-  // Cursor expand on hover
-  document.querySelectorAll('a, button, .iw, .design-card').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-      cur.style.cssText += ';width:36px;height:36px;background:transparent;border:1px solid var(--ink);border-radius:50%;margin:-15px 0 0 -15px;';
-      trail.style.opacity = '0';
-    });
-    el.addEventListener('mouseleave', () => {
-      cur.style.cssText = '';
-      cur.style.transform = `translate(${mx - 3}px, ${my - 3}px)`;
-      trail.style.opacity = '1';
-    });
-  });
+document.addEventListener(‘mousemove’, e => {
+mx = e.clientX; my = e.clientY;
+cur.style.transform = `translate(${mx - 3}px, ${my - 3}px)`;
+});
+(function animTrail() {
+tx += (mx - tx) * 0.1;
+ty += (my - ty) * 0.1;
+trail.style.transform = `translate(${tx}px, ${ty}px)`;
+requestAnimationFrame(animTrail);
+})();
 
-  // Nav scroll
-  window.addEventListener('scroll', () => {
-    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 40);
-  });
+// Cursor expand on hover
+document.querySelectorAll(‘a, button, .iw, .design-card’).forEach(el => {
+el.addEventListener(‘mouseenter’, () => {
+cur.style.cssText += ‘;width:36px;height:36px;background:transparent;border:1px solid var(–ink);border-radius:50%;margin:-15px 0 0 -15px;’;
+trail.style.opacity = ‘0’;
+});
+el.addEventListener(‘mouseleave’, () => {
+cur.style.cssText = ‘’;
+cur.style.transform = `translate(${mx - 3}px, ${my - 3}px)`;
+trail.style.opacity = ‘1’;
+});
+});
 
-  // Reveal on scroll
-  const ro = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); } });
-  }, { threshold: 0.05 });
-  document.querySelectorAll('.img-row, .img-pair').forEach(el => ro.observe(el));
-</script>
+// Nav scroll
+window.addEventListener(‘scroll’, () => {
+document.getElementById(‘header’).classList.toggle(‘scrolled’, window.scrollY > 40);
+});
 
-</body>
-</html>
+// Reveal on scroll
+const ro = new IntersectionObserver(entries => {
+en
